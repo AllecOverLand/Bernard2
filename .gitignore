@@ -126,3 +126,6 @@ node_modules/
 *.pth
 *.mp4
 *.wav
+*cookie*.json
+*credentials*.json
+*.sqlite*
