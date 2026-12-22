@@ -1,0 +1,128 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Databases
+*.db
+
+# Virtual environments
+env/
+venv/
+.env
+config.env
+config.txt
+config*
+*env*
+.venv
+bernard_env/
+vision_env/
+beta_bakup/
+*backup*
+snips_dataset/
+voice/
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE-specific files
+.idea/
+.vscode/
+
+# Project-specific ignores / User-generated content / Temporary files
+BetaBakUp/
+Unused/
+source_code/
+downloads/
+*test*
+*bak*
+*copy*
+senses/vision/db_faces/
+senses/vision/models
+senses/vision/bak/
+
+# Media files
+# Video
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.flv
+*.png
+*.webm
+# Audio
+*.mp3
+*.wav
+*.ogg
+*.aac
+*.flac
+*.jpg
+*.csv
+*log*
+known_faces.json
+train_intent_bert_v2.py
+train_intent_bert.py
+benchmark_intent.py
+debug_onnx.py
+download_snips.py
+prep_snips_for_bernard.py
+train_debug.py
+models/snips_dataset.zip
+benchmark_intent_accuracy.py
+bigo.jpg
+errors.md
+last_synced_vision_id.txt
+old_db_viewer.py
+py_writer_log.txt
+requirements.txt
+train_intent_bert_v2_cpu.py
+mod_plan/Phase1/StillMissing.MD
+models/intent_classifier_v2.onnx
+models/intent_classifier_v2.pt
+models/intent_classifier.onnx
+models/intent_map_v2.json
+models/intent_bert_finetuned/model.safetensors
+models/intent_bert_finetuned/special_tokens_map.json
+models/intent_bert_finetuned/tokenizer_config.json
+models/intent_bert_finetuned/tokenizer.json
+models/intent_bert_finetuned/vocab.txt
+Unused/py_writer_log.txt
+bernard_memories_index.json
+bernard_memories_index.faiss
+benchmark_intent_accuracy.py
+bigo.jpg
+errors.md
+train_intent_bert_v2_cpu.py
+Unused/py_writer_log.txt
+
+# Local settings, credentials and generated files
+.env
+*.env
+.env.*
+keyfile.py
+*.pem
+*.key
+*.log
+*.bak
+*.zip
+*.whl
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+*.db
+*.sqlite*
+*.pth
+*.mp4
+*.wav
